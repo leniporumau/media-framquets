@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FarmQuest - Media Pembelajaran</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f8e9;
+    color: #354b32;
+}
+
+header {
+    background: #438b45;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    background: #286b36;
+    padding: 12px;
+    text-align: center;
+}
+
+nav button {
+    background: white;
+    color: #286b36;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+nav button:hover {
+    background: #ffe58a;
+}
+
+.page {
+    display: none;
+    padding: 35px 20px;
+    max-width: 1000px;
+    margin: auto;
+    min-height: 450px;
+}
+
+.page.active {
+    display: block;
+}
+
+.hero {
+    text-align: center;
+    background: #d9efbd;
+    padding: 50px 20px;
+    border-radius: 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #286b36;
+    margin: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+.btn {
+    background: #e9a52c;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #d58b13;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.card h3 {
+    color: #438b45;
+    margin-bottom: 12px;
+}
+
+.card img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    margin: 12px 0;
+}
+
+.card p, .card li {
+    line-height: 1.8;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    background: #eaf5df;
+    border: 2px solid #9ac58b;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+}
+
+.option:hover {
+    background: #d1eabf;
+}
+
+#hasil {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background: #286b36;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌾 FARMQUEST 🌾</h1>
+    <p>Petualangan Belajar yang Menyenangkan</p>
+</header>
+
+<nav>
+    <button onclick="showPage('home')">Home</button>
+    <button onclick="showPage('tujuan')">Tujuan</button>
+    <button onclick="showPage('materi')">Materi</button>
+    <button onclick="showPage('contoh')">Contoh Soal</button>
+    <button onclick="showPage('latihan')">Latihan</button>
+    <button onclick="showPage('evaluasi')">Evaluasi</button>
+</nav>
+
+<!-- HALAMAN HOME -->
+<section id="home" class="page active">
+    <div class="hero">
+        <h2>Selamat Datang di FarmQuest!</h2>
+
+        <img src="foto ilustrasi.jpeg" alt="Ilustrasi Pertanian">
+
+        <p>
+        Ayo belajar matematika melalui petualangan
+        seru di dunia pertanian!
+        </p>
+
+        <button class="btn"
+        onclick="showPage('tujuan')">
+        MULAI PETUALANGAN
+        </button>
+    </div>
+</section>
+
+<!-- TUJUAN -->
+<section id="tujuan" class="page">
+    <div class="card">
+        <h2>🎯 Tujuan Pembelajaran</h2>
+        <p>Setelah mengikuti pembelajaran ini,
+        peserta didik diharapkan mampu:</p>
+
+        <ul>
+            <li>Memahami konsep materi pembelajaran.</li>
+            <li>Mengidentifikasi permasalahan matematika.</li>
+            <li>Menyelesaikan soal matematika.</li>
+            <li>Menerapkan konsep matematika dalam kehidupan sehari-hari.</li>
+        </ul>
+
+        <button class="btn"
+        onclick="showPage('materi')">Lanjut Materi</button>
+    </div>
+</section>
+
+<!-- MATERI -->
+<section id="materi" class="page">
+    <h2>📚 Materi Pembelajaran</h2>
+
+    <div class="card">
+        <h3>Belajar Matematika di Dunia Pertanian</h3>
+
+        <img src="foto media.jpeg" alt="Kebun pertanian">
+
+        <p>
+        Dalam kehidupan sehari-hari, matematika
+        dapat ditemukan dalam kegiatan pertanian.
+        Contohnya menghitung jumlah tanaman,
+        luas lahan, dan hasil panen.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Contoh Penerapan Matematika</h3>
+
+        <p>
+        Pak Budi mempunyai 4 baris tanaman jagung.
+        Setiap baris terdapat 5 tanaman.
+        </p>
+
+        <p><b>Jumlah seluruh tanaman:</b></p>
+
+        <p>4 × 5 = 20 tanaman.</p>
+    </div>
+
+    <button class="btn"
+    onclick="showPage('contoh')">Lanjut Contoh Soal</button>
+</section>
+
+<!-- CONTOH SOAL -->
+<section id="contoh" class="page">
+    <h2>✏️ Contoh Soal</h2>
+
+    <div class="card">
+        <h3>Soal:</h3>
+
+        <p>
+        Seorang petani menanam 6 baris tanaman.
+        Setiap baris berisi 4 tanaman.
+        Berapakah jumlah seluruh tanaman?
+        </p>
+
+        <h3>Penyelesaian:</h3>
+
+        <p>Diketahui:</p>
+        <p>Jumlah baris = 6</p>
+        <p>Tanaman setiap baris = 4</p>
+
+        <p>Ditanyakan: Jumlah seluruh tanaman.</p>
+
+        <p><b>Jawab:</b></p>
+        <p>6 × 4 = 24 tanaman.</p>
+
+        <p>Jadi, jumlah seluruh tanaman adalah
+        <b>24 tanaman.</b></p>
+    </div>
+
+    <button class="btn"
+    onclick="showPage('latihan')">Mulai Latihan</button>
+</section>
+
+<!-- LATIHAN -->
+<section id="latihan" class="page">
+    <h2>🌱 Latihan Soal</h2>
+
+    <div class="card">
+        <h3 id="nomor">Soal 1</h3>
+        <p id="pertanyaan"></p>
+
+        <div id="pilihan"></div>
+
+        <p id="hasil"></p>
+
+        <button class="btn" onclick="nextQuestion()">
+        Soal Berikutnya
+        </button>
+    </div>
+</section>
+
+<!-- EVALUASI -->
+<section id="evaluasi" class="page">
+    <div class="card">
+        <h2>🏆 Evaluasi Pembelajaran</h2>
+
+        <p>
+        Selamat! Kamu telah menyelesaikan
+        petualangan FarmQuest.
+        </p>
+
+        <p id="nilai">
+        Selesaikan latihan untuk melihat nilai.
+        </p>
+
+        <button class="btn"
+        onclick="showPage('home')">
+        Kembali ke Home
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FarmQuest - Media Pembelajaran Interaktif</p>
+    <p>Belajar Matematika Menjadi Lebih Menyenangkan</p>
+</footer>
+
+<script>
+
+function showPage(id) {
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+}
+
+const questions = [
+    {
+        q: "Ada 3 baris tanaman. Setiap baris berisi 4 tanaman. Jumlah tanaman adalah?",
+        a: ["7", "12", "10", "15"],
+        correct: 1
+    },
+    {
+        q: "Petani mempunyai 5 keranjang. Setiap keranjang berisi 2 buah. Jumlah buah adalah?",
+        a: ["10", "7", "12", "15"],
+        correct: 0
+    },
+    {
+        q: "Hasil dari 6 × 3 adalah?",
+        a: ["12", "15", "18", "20"],
+        correct: 2
+    }
+];
+
+let current = 0;
+let score = 0;
+let answered = false;
+
+function loadQuestion() {
+    answered = false;
+
+    document.getElementById("nomor").innerText =
+    "Soal " + (current + 1);
+
+    document.getElementById("pertanyaan").innerText =
+    questions[current].q;
+
+    document.getElementById("hasil").innerText = "";
+
+    let html = "";
+
+    questions[current].a.forEach((answer, index) => {
+        html += `<button class="option"
+        onclick="checkAnswer(${index})">
+        ${String.fromCharCode(65 + index)}. ${answer}
+        </button>`;
+    });
+
+    document.getElementById("pilihan").innerHTML = html;
+}
+
+function checkAnswer(index) {
+    if (answered) return;
+
+    answered = true;
+
+    let correct = questions[current].correct;
+
+    if (index === correct) {
+        score++;
+        document.getElementById("hasil").innerText =
+        "Benar! Jawaban kamu tepat. 🎉";
+    } else {
+        document.getElementById("hasil").innerText =
+        "Belum tepat. Jawaban yang benar adalah " +
+        questions[current].a[correct];
+    }
+}
+
+function nextQuestion() {
+    if (!answered) {
+        alert("Pilih jawaban terlebih dahulu!");
+        return;
+    }
+
+    if (current < questions.length - 1) {
+        current++;
+        loadQuestion();
+    } else {
+        document.getElementById("nilai").innerText =
+        "Nilai kamu: " +
+        (score / questions.length * 100) +
+        " dari 100. Jawaban benar: " +
+        score + " dari " + questions.length;
+
+        showPage('evaluasi');
+    }
+}
+
+loadQuestion();
+
+</script>
+
+</body>
+</html>
